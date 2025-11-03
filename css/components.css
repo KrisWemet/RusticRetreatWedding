@@ -1,0 +1,437 @@
+/* ============================================
+   COMPONENTS STYLES
+   Reusable component styles
+
+   EDIT INSTRUCTIONS:
+   - Card styles: Modify padding, borders, shadows
+   - Badge styles: Change colors and positioning
+   - Feature icons: Update sizes and colors
+   ============================================ */
+
+/* ============================================
+   FEATURE CARDS (About Section)
+   Edit: Card colors, spacing, icon styles
+   ============================================ */
+.feature-card {
+    text-align: center;
+    padding: var(--spacing-xl);
+    background-color: white;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-normal);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-md);
+    /* If you want to use custom icons, replace emoji with:
+    width: 60px;
+    height: 60px;
+    background-image: url('../images/icons/icon-name.svg');
+    background-size: cover;
+    */
+}
+
+.feature-card h3 {
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-sm);
+    font-size: var(--font-size-h5);
+}
+
+.feature-card p {
+    color: var(--color-text-medium);
+    margin: 0;
+}
+
+/* ============================================
+   PACKAGE CARDS
+   Edit: Pricing display, featured styles, features list
+   ============================================ */
+.package-card {
+    position: relative;
+    background-color: white;
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    transition: all var(--transition-normal);
+    display: flex;
+    flex-direction: column;
+}
+
+.package-card:hover {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-xl);
+    transform: translateY(-5px);
+}
+
+/* Featured Package - Edit to highlight your main package */
+.package-featured {
+    border-color: var(--color-primary);
+    border-width: 3px;
+    box-shadow: var(--shadow-lg);
+}
+
+.package-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--color-accent);
+    color: var(--color-text-dark);
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-sm);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.package-header {
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-lg);
+    border-bottom: 2px solid var(--color-border);
+}
+
+.package-header h3 {
+    color: var(--color-primary);
+    font-size: var(--font-size-h3);
+    margin-bottom: var(--spacing-sm);
+}
+
+.package-price {
+    font-size: var(--font-size-h4);
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin: 0;
+}
+
+/* Package Features List */
+.package-features {
+    list-style: none;
+    margin-bottom: var(--spacing-xl);
+    flex-grow: 1;
+}
+
+.package-features li {
+    padding: var(--spacing-sm) 0;
+    padding-left: var(--spacing-lg);
+    position: relative;
+    color: var(--color-text-medium);
+    line-height: 1.6;
+}
+
+.package-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--color-secondary);
+    font-weight: 700;
+}
+
+.package-features li:first-child {
+    font-weight: 700;
+    color: var(--color-text-dark);
+}
+
+.package-features li:first-child::before {
+    content: none;
+}
+
+/* ============================================
+   TESTIMONIAL CARDS
+   Edit: Quote styles, author display
+   ============================================ */
+.testimonial-card {
+    background-color: white;
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border-left: 4px solid var(--color-accent);
+    transition: all var(--transition-normal);
+}
+
+.testimonial-card:hover {
+    box-shadow: var(--shadow-xl);
+    transform: translateY(-3px);
+}
+
+.testimonial-content {
+    margin-bottom: var(--spacing-lg);
+}
+
+.testimonial-content p {
+    font-size: var(--font-size-lg);
+    font-style: italic;
+    color: var(--color-text-medium);
+    line-height: 1.7;
+    position: relative;
+    padding-left: var(--spacing-lg);
+}
+
+.testimonial-content p::before {
+    content: """;
+    position: absolute;
+    left: 0;
+    top: -10px;
+    font-size: 3rem;
+    color: var(--color-accent);
+    font-family: Georgia, serif;
+    line-height: 1;
+}
+
+.testimonial-author {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.testimonial-author strong {
+    color: var(--color-primary);
+    font-size: var(--font-size-lg);
+}
+
+.testimonial-author span {
+    color: var(--color-text-light);
+    font-size: var(--font-size-sm);
+}
+
+/* ============================================
+   VENUE SPECS LIST
+   Edit: List item styles
+   ============================================ */
+.venue-specs {
+    background-color: var(--color-background-alt);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+}
+
+.venue-specs strong {
+    color: var(--color-primary);
+}
+
+/* ============================================
+   SCROLL TO TOP BUTTON (Optional)
+   Add to HTML if needed: <button class="scroll-to-top">↑</button>
+   ============================================ */
+.scroll-to-top {
+    position: fixed;
+    bottom: var(--spacing-lg);
+    right: var(--spacing-lg);
+    width: 50px;
+    height: 50px;
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xl);
+    cursor: pointer;
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-normal);
+    z-index: 999;
+}
+
+.scroll-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-to-top:hover {
+    background-color: var(--color-primary-dark);
+    transform: translateY(-3px);
+}
+
+/* ============================================
+   LOADING STATES & PLACEHOLDERS
+   For images that haven't loaded yet
+   ============================================ */
+.image-placeholder {
+    background: linear-gradient(
+        90deg,
+        var(--color-background-alt) 0%,
+        var(--color-border) 50%,
+        var(--color-background-alt) 100%
+    );
+    background-size: 200% 100%;
+    animation: loading 1.5s ease-in-out infinite;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* ============================================
+   BADGE ELEMENTS
+   For "New", "Popular", etc.
+   ============================================ */
+.badge {
+    display: inline-block;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: var(--radius-sm);
+}
+
+.badge-primary {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.badge-accent {
+    background-color: var(--color-accent);
+    color: var(--color-text-dark);
+}
+
+.badge-outline {
+    background-color: transparent;
+    border: 2px solid var(--color-primary);
+    color: var(--color-primary);
+}
+
+/* ============================================
+   DIVIDER LINES
+   Decorative separators between sections
+   ============================================ */
+.divider {
+    width: 60px;
+    height: 3px;
+    background-color: var(--color-accent);
+    margin: var(--spacing-lg) auto;
+}
+
+.divider-wide {
+    width: 100%;
+    height: 1px;
+    background-color: var(--color-border);
+    margin: var(--spacing-xl) 0;
+}
+
+/* ============================================
+   ALERT/NOTIFICATION BOXES
+   For important messages
+   ============================================ */
+.alert {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--radius-md);
+    border-left: 4px solid;
+    margin-bottom: var(--spacing-md);
+}
+
+.alert-info {
+    background-color: #E3F2FD;
+    border-color: #2196F3;
+    color: #0D47A1;
+}
+
+.alert-success {
+    background-color: #E8F5E9;
+    border-color: #4CAF50;
+    color: #1B5E20;
+}
+
+.alert-warning {
+    background-color: #FFF3E0;
+    border-color: #FF9800;
+    color: #E65100;
+}
+
+.alert-error {
+    background-color: #FFEBEE;
+    border-color: #F44336;
+    color: #B71C1C;
+}
+
+/* ============================================
+   ICON STYLES
+   If using custom icon sets
+   ============================================ */
+.icon {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+.icon-sm {
+    width: 16px;
+    height: 16px;
+}
+
+.icon-lg {
+    width: 32px;
+    height: 32px;
+}
+
+.icon-xl {
+    width: 48px;
+    height: 48px;
+}
+
+/* ============================================
+   HOVER OVERLAY EFFECTS
+   For gallery items and images
+   ============================================ */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0);
+    transition: background-color var(--transition-normal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    opacity: 0;
+}
+
+.overlay:hover {
+    background-color: rgba(0, 0, 0, 0.6);
+    opacity: 1;
+}
+
+/* ============================================
+   STATS/NUMBERS DISPLAY
+   For showcasing venue statistics
+   ============================================ */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--spacing-lg);
+    text-align: center;
+    padding: var(--spacing-xl) 0;
+}
+
+.stat-item {
+    padding: var(--spacing-md);
+}
+
+.stat-number {
+    font-size: var(--font-size-h2);
+    font-weight: 700;
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+    margin-bottom: var(--spacing-xs);
+}
+
+.stat-label {
+    color: var(--color-text-medium);
+    font-size: var(--font-size-sm);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}

@@ -1,0 +1,358 @@
+/* ============================================
+   BASE STYLES
+   Foundation styles including CSS variables,
+   reset, typography, and global utilities
+
+   EDIT INSTRUCTIONS:
+   - Colors: Update CSS variables in :root
+   - Fonts: Change font families and sizes
+   - Spacing: Modify spacing scale
+   ============================================ */
+
+/* ============================================
+   CSS CUSTOM PROPERTIES (VARIABLES)
+   Edit these to change site-wide colors and fonts
+   ============================================ */
+:root {
+    /* Color Palette - Edit these values */
+    --color-primary: #8B5E3C;           /* Warm brown */
+    --color-primary-dark: #6B4423;      /* Darker brown */
+    --color-primary-light: #A67C52;     /* Lighter brown */
+
+    --color-secondary: #4A5D4F;         /* Forest green */
+    --color-secondary-dark: #3A4D3F;    /* Darker green */
+    --color-secondary-light: #5A6D5F;   /* Lighter green */
+
+    --color-accent: #D4A574;            /* Gold/tan accent */
+    --color-accent-light: #E4B584;      /* Lighter gold */
+
+    --color-text-dark: #2C2C2C;         /* Main text color */
+    --color-text-medium: #5A5A5A;       /* Secondary text */
+    --color-text-light: #8A8A8A;        /* Tertiary text */
+
+    --color-background: #FFFFFF;        /* White background */
+    --color-background-alt: #F9F6F3;    /* Off-white/cream */
+    --color-background-dark: #2C2C2C;   /* Dark background */
+
+    --color-border: #E5E5E5;            /* Light borders */
+    --color-border-medium: #CCCCCC;     /* Medium borders */
+
+    /* Typography - Edit font families and sizes */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
+
+    --font-size-base: 16px;
+    --font-size-sm: 14px;
+    --font-size-lg: 18px;
+    --font-size-xl: 20px;
+
+    --font-size-h1: 3.5rem;             /* 56px */
+    --font-size-h2: 2.5rem;             /* 40px */
+    --font-size-h3: 1.75rem;            /* 28px */
+    --font-size-h4: 1.5rem;             /* 24px */
+    --font-size-h5: 1.25rem;            /* 20px */
+    --font-size-h6: 1rem;               /* 16px */
+
+    /* Spacing Scale - Edit for consistent spacing */
+    --spacing-xs: 0.5rem;               /* 8px */
+    --spacing-sm: 1rem;                 /* 16px */
+    --spacing-md: 1.5rem;               /* 24px */
+    --spacing-lg: 2rem;                 /* 32px */
+    --spacing-xl: 3rem;                 /* 48px */
+    --spacing-2xl: 4rem;                /* 64px */
+    --spacing-3xl: 6rem;                /* 96px */
+
+    /* Layout */
+    --max-width-container: 1200px;
+    --max-width-text: 800px;
+
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+    --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-full: 9999px;
+}
+
+/* ============================================
+   CSS RESET & BASE ELEMENTS
+   Normalize browser defaults
+   ============================================ */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: var(--font-size-base);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    line-height: 1.6;
+    color: var(--color-text-dark);
+    background-color: var(--color-background);
+    overflow-x: hidden;
+}
+
+/* ============================================
+   TYPOGRAPHY
+   Headings, paragraphs, and text elements
+   ============================================ */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: var(--spacing-md);
+    color: var(--color-text-dark);
+}
+
+h1 {
+    font-size: var(--font-size-h1);
+}
+
+h2 {
+    font-size: var(--font-size-h2);
+}
+
+h3 {
+    font-size: var(--font-size-h3);
+}
+
+h4 {
+    font-size: var(--font-size-h4);
+}
+
+h5 {
+    font-size: var(--font-size-h5);
+}
+
+h6 {
+    font-size: var(--font-size-h6);
+}
+
+p {
+    margin-bottom: var(--spacing-sm);
+}
+
+.lead {
+    font-size: var(--font-size-lg);
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--color-text-medium);
+}
+
+/* ============================================
+   LINKS
+   ============================================ */
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+a:hover {
+    color: var(--color-primary-dark);
+}
+
+a:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+/* ============================================
+   LISTS
+   ============================================ */
+ul, ol {
+    list-style-position: inside;
+    margin-bottom: var(--spacing-sm);
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* ============================================
+   IMAGES
+   ============================================ */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ============================================
+   BUTTONS
+   Edit: Button styles, colors, and hover effects
+   ============================================ */
+.btn {
+    display: inline-block;
+    padding: var(--spacing-sm) var(--spacing-lg);
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    border: 2px solid transparent;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    line-height: 1.5;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: white;
+    border-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-dark);
+    border-color: var(--color-primary-dark);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: white;
+    border-color: white;
+}
+
+.btn-secondary:hover {
+    background-color: white;
+    color: var(--color-primary);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-outline:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+/* ============================================
+   FORMS
+   Edit: Input styles and colors
+   ============================================ */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: var(--spacing-sm);
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    color: var(--color-text-dark);
+    background-color: var(--color-background);
+    border: 2px solid var(--color-border-medium);
+    border-radius: var(--radius-sm);
+    transition: border-color var(--transition-fast);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+textarea {
+    resize: vertical;
+}
+
+label {
+    display: block;
+    margin-bottom: var(--spacing-xs);
+    font-weight: 600;
+    color: var(--color-text-dark);
+}
+
+/* ============================================
+   UTILITY CLASSES
+   Reusable helper classes
+   ============================================ */
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: var(--max-width-container);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+/* Text alignment */
+.text-center {
+    text-align: center;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.text-right {
+    text-align: right;
+}
+
+/* Spacing utilities */
+.mb-sm { margin-bottom: var(--spacing-sm); }
+.mb-md { margin-bottom: var(--spacing-md); }
+.mb-lg { margin-bottom: var(--spacing-lg); }
+.mb-xl { margin-bottom: var(--spacing-xl); }
+
+.mt-sm { margin-top: var(--spacing-sm); }
+.mt-md { margin-top: var(--spacing-md); }
+.mt-lg { margin-top: var(--spacing-lg); }
+.mt-xl { margin-top: var(--spacing-xl); }
+
+/* Display utilities */
+.hidden {
+    display: none;
+}
+
+.visible {
+    display: block;
+}
+
+/* Accessibility */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}

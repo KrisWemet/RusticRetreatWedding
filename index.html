@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================
+         META INFORMATION
+         Edit: Update site title, description, and keywords
+         ============================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rustic Retreat Weddings - Your perfect countryside wedding venue with barn charm and natural beauty">
+    <meta name="keywords" content="rustic wedding, barn wedding, countryside venue, wedding reception, outdoor wedding">
+    <meta name="author" content="Rustic Retreat Weddings">
+
+    <title>Rustic Retreat Weddings | Your Dream Countryside Wedding Venue</title>
+
+    <!-- ============================================
+         STYLESHEETS
+         Modular CSS - Each handles specific aspects
+         ============================================ -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- ============================================
+         FONTS
+         Edit: Change font families here
+         ============================================ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ============================================
+         HEADER SECTION
+         Edit: Navigation links, logo, contact info
+         ============================================ -->
+    <header class="site-header" id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <!-- Logo -->
+                    <div class="logo">
+                        <a href="#home">
+                            <h1>Rustic Retreat</h1>
+                            <span class="logo-subtitle">Weddings</span>
+                        </a>
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+
+                    <!-- Navigation Menu -->
+                    <ul class="nav-menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#venue">The Venue</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact" class="btn-nav">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============================================
+         HERO SECTION
+         Edit: Main heading, subheading, CTA button text
+         Image: Replace background in CSS
+         ============================================ -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-title">Your Perfect Day Awaits</h2>
+            <p class="hero-subtitle">Where rustic charm meets timeless elegance</p>
+            <div class="hero-buttons">
+                <a href="#packages" class="btn btn-primary">View Packages</a>
+                <a href="#contact" class="btn btn-secondary">Schedule a Tour</a>
+            </div>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT SECTION
+         Edit: Description text, features list
+         ============================================ -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Welcome to Rustic Retreat</h2>
+                <p class="section-subtitle">Creating unforgettable moments in nature's embrace</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">
+                        Nestled among rolling hills and ancient oak trees, Rustic Retreat Weddings
+                        offers the perfect blend of natural beauty and rustic charm for your special day.
+                    </p>
+                    <p>
+                        Our beautifully restored barn venue provides an intimate and authentic setting
+                        for weddings that celebrate love, family, and the simple beauty of the countryside.
+                        With sprawling meadows, charming pathways, and breathtaking sunset views, every
+                        corner of our property tells a story.
+                    </p>
+                    <p>
+                        Whether you're dreaming of an elegant barn reception, an outdoor ceremony under
+                        the stars, or a combination of both, our dedicated team will work with you to
+                        bring your vision to life.
+                    </p>
+                </div>
+
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌾</div>
+                        <h3>Authentic Charm</h3>
+                        <p>Original barn architecture with modern amenities</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌳</div>
+                        <h3>Natural Beauty</h3>
+                        <p>Surrounded by 50 acres of pristine countryside</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✨</div>
+                        <h3>Full Service</h3>
+                        <p>Comprehensive wedding planning and coordination</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💑</div>
+                        <h3>Your Vision</h3>
+                        <p>Customizable packages to fit your unique style</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         VENUE DETAILS SECTION
+         Edit: Venue features, capacity, amenities
+         ============================================ -->
+    <section class="venue-section" id="venue">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The Venue</h2>
+                <p class="section-subtitle">Every detail designed for your perfect day</p>
+            </div>
+
+            <div class="venue-grid">
+                <!-- Main Barn -->
+                <div class="venue-item">
+                    <div class="venue-image">
+                        <!-- Replace with actual image path -->
+                        <img src="images/barn-interior.jpg" alt="Main Barn Interior" loading="lazy">
+                    </div>
+                    <div class="venue-details">
+                        <h3>The Main Barn</h3>
+                        <p>Our beautifully restored 1920s barn features exposed wooden beams,
+                        vintage chandeliers, and panoramic windows overlooking the countryside.</p>
+                        <ul class="venue-specs">
+                            <li><strong>Capacity:</strong> Up to 200 guests</li>
+                            <li><strong>Space:</strong> 5,000 sq ft</li>
+                            <li><strong>Features:</strong> Climate controlled, full kitchen, bridal suite</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Outdoor Ceremony Site -->
+                <div class="venue-item venue-item-reverse">
+                    <div class="venue-image">
+                        <img src="images/ceremony-site.jpg" alt="Outdoor Ceremony Site" loading="lazy">
+                    </div>
+                    <div class="venue-details">
+                        <h3>Ceremony Gardens</h3>
+                        <p>Exchange vows under our rustic wooden arbor, surrounded by wildflowers
+                        and towering oak trees, with the gentle countryside as your backdrop.</p>
+                        <ul class="venue-specs">
+                            <li><strong>Setting:</strong> Manicured garden with natural surroundings</li>
+                            <li><strong>Seating:</strong> Up to 250 guests</li>
+                            <li><strong>Features:</strong> Custom arbor, stone pathway, backup indoor option</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Reception Courtyard -->
+                <div class="venue-item">
+                    <div class="venue-image">
+                        <img src="images/courtyard.jpg" alt="Reception Courtyard" loading="lazy">
+                    </div>
+                    <div class="venue-details">
+                        <h3>Courtyard & Terrace</h3>
+                        <p>An enchanting outdoor space perfect for cocktail hours, with string lights,
+                        fire pits, and rustic lounge furniture.</p>
+                        <ul class="venue-specs">
+                            <li><strong>Space:</strong> 3,000 sq ft outdoor area</li>
+                            <li><strong>Ambiance:</strong> String lights, fire features, bar area</li>
+                            <li><strong>Features:</strong> Covered areas, outdoor sound system</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         GALLERY SECTION
+         Edit: Add/remove images
+         Images folder: /images/gallery/
+         ============================================ -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gallery</h2>
+                <p class="section-subtitle">Glimpses of unforgettable moments</p>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Gallery items - Replace with actual image paths -->
+                <div class="gallery-item">
+                    <img src="images/gallery/wedding-1.jpg" alt="Wedding ceremony" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/wedding-2.jpg" alt="Reception hall" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/wedding-3.jpg" alt="Outdoor setup" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/wedding-4.jpg" alt="Couple portrait" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/wedding-5.jpg" alt="Table settings" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/wedding-6.jpg" alt="Evening ambiance" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PACKAGES SECTION
+         Edit: Package names, prices, features
+         ============================================ -->
+    <section class="packages-section" id="packages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Wedding Packages</h2>
+                <p class="section-subtitle">Choose the perfect package for your celebration</p>
+            </div>
+
+            <div class="packages-grid">
+                <!-- Essential Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Essential</h3>
+                        <p class="package-price">Starting at $4,500</p>
+                    </div>
+                    <ul class="package-features">
+                        <li>Venue rental for 8 hours</li>
+                        <li>Ceremony & reception setup</li>
+                        <li>Tables and chairs for 100 guests</li>
+                        <li>Basic sound system</li>
+                        <li>Parking coordination</li>
+                        <li>Day-of coordinator</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- Classic Package -->
+                <div class="package-card package-featured">
+                    <div class="package-badge">Most Popular</div>
+                    <div class="package-header">
+                        <h3>Classic</h3>
+                        <p class="package-price">Starting at $7,500</p>
+                    </div>
+                    <ul class="package-features">
+                        <li>Everything in Essential, plus:</li>
+                        <li>Venue rental for 12 hours</li>
+                        <li>Seating for up to 175 guests</li>
+                        <li>Bridal suite access</li>
+                        <li>String light installation</li>
+                        <li>Custom signage & decor setup</li>
+                        <li>Full event coordination</li>
+                        <li>Rehearsal dinner space</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Learn More</a>
+                </div>
+
+                <!-- Premium Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Premium</h3>
+                        <p class="package-price">Starting at $12,000</p>
+                    </div>
+                    <ul class="package-features">
+                        <li>Everything in Classic, plus:</li>
+                        <li>Full weekend access</li>
+                        <li>Seating for up to 250 guests</li>
+                        <li>Premium lighting package</li>
+                        <li>Catering kitchen access</li>
+                        <li>Vendor coordination services</li>
+                        <li>Custom floor plan design</li>
+                        <li>Post-wedding brunch space</li>
+                        <li>Complimentary anniversary stay</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+
+            <div class="package-note">
+                <p><strong>Note:</strong> All packages are customizable. Contact us for a personalized quote.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         TESTIMONIALS SECTION
+         Edit: Client names, quotes, wedding dates
+         ============================================ -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Couples Say</h2>
+                <p class="section-subtitle">Real stories from real weddings</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Rustic Retreat made our wedding day absolutely magical. The venue's natural
+                        beauty required minimal decoration, and the staff went above and beyond to ensure
+                        everything was perfect. Our guests are still raving about it!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Sarah & Michael</strong>
+                        <span>Married June 2024</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"We fell in love with the barn the moment we saw it. The combination of rustic
+                        charm and modern amenities was exactly what we wanted. The team's attention to
+                        detail made our planning process stress-free."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Emily & James</strong>
+                        <span>Married September 2024</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"From our first visit to the big day, everyone at Rustic Retreat was incredible.
+                        The sunset ceremony in the gardens was breathtaking, and dancing under the stars
+                        in the barn was a dream come true."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Jessica & David</strong>
+                        <span>Married May 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION
+         Edit: Contact info, form fields, email address
+         ============================================ -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">Let's start planning your perfect day</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h3>Visit Us</h3>
+                    <div class="info-item">
+                        <strong>Address</strong>
+                        <p>1234 Countryside Lane<br>
+                        Meadowville, ST 12345</p>
+                    </div>
+
+                    <div class="info-item">
+                        <strong>Phone</strong>
+                        <p><a href="tel:+15551234567">(555) 123-4567</a></p>
+                    </div>
+
+                    <div class="info-item">
+                        <strong>Email</strong>
+                        <p><a href="mailto:hello@rusticretreatweddings.com">hello@rusticretreatweddings.com</a></p>
+                    </div>
+
+                    <div class="info-item">
+                        <strong>Hours</strong>
+                        <p>Tours by appointment only<br>
+                        Tuesday - Sunday, 10am - 6pm</p>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Pinterest">Pinterest</a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <form id="wedding-inquiry-form">
+                        <div class="form-group">
+                            <label for="name">Your Names *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="wedding-date">Preferred Date</label>
+                                <input type="date" id="wedding-date" name="wedding-date">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="guest-count">Guest Count</label>
+                                <select id="guest-count" name="guest-count">
+                                    <option value="">Select range</option>
+                                    <option value="50">Up to 50</option>
+                                    <option value="100">50-100</option>
+                                    <option value="150">100-150</option>
+                                    <option value="200">150-200</option>
+                                    <option value="250">200+</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Tell us about your vision *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         Edit: Copyright, links, social media
+         ============================================ -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Rustic Retreat Weddings</h4>
+                    <p>Creating unforgettable moments in the heart of the countryside.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#venue">The Venue</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Policies</h4>
+                    <ul>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Pinterest">PI</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Rustic Retreat Weddings. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         JAVASCRIPT
+         ============================================ -->
+    <script src="js/main.js"></script>
+</body>
+</html>
